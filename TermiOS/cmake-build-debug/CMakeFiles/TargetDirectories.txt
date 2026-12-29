@@ -1,0 +1,3 @@
+C:/TermiOS/cmake-build-debug/CMakeFiles/TermiOS.dir
+C:/TermiOS/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/TermiOS/cmake-build-debug/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/TermiOS/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\TermiOS.dir\\TermiOS_Gemini.c.obj -c C:\\TermiOS\\TermiOS_Gemini.c",
+  "file": "C:/TermiOS/TermiOS_Gemini.c",
+  "output": "C:/TermiOS/cmake-build-debug/CMakeFiles/TermiOS.dir/TermiOS_Gemini.c.obj"
+}
+]
